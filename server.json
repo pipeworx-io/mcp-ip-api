@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pipeworx-io/ip-api",
+  "title": "Ip Api",
+  "description": "ip-api.com MCP.",
+  "version": "0.1.0",
+  "websiteUrl": "https://pipeworx.io/packs/ip-api",
+  "repository": {
+    "url": "https://github.com/pipeworx-io/mcp-ip-api",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gateway.pipeworx.io/ip-api/mcp"
+    }
+  ]
+}
